@@ -1,5 +1,5 @@
 {
- "t": 1796235981.4482038,
+ "t": 1796327302.4188325,
  "data": [
   {
    "title": "OPEC-JMMC Meetings",
@@ -688,14 +688,6 @@
    "impact": "Low",
    "forecast": "1.5%",
    "previous": "2.5%"
-  },
-  {
-   "title": "French 10-y Bond Auction",
-   "country": "EUR",
-   "date": "2026-12-03T05:18:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
   },
   {
    "title": "Challenger Job Cuts y/y",
