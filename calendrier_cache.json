@@ -1,5 +1,5 @@
 {
- "t": 1796615046.184764,
+ "t": 1796652943.6066668,
  "data": [
   {
    "title": "ANZ Job Advertisements m/m",
@@ -36,7 +36,7 @@
   {
    "title": "Lloyds HPI m/m",
    "country": "GBP",
-   "date": "2026-12-07T02:00:00-05:00",
+   "date": "2026-12-07T02:04:00-05:00",
    "impact": "Low",
    "forecast": "0.2%",
    "previous": "-0.6%"
