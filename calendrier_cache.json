@@ -1,5 +1,5 @@
 {
- "t": 1797834205.9656014,
+ "t": 1797868459.037902,
  "data": [
   {
    "title": "Private Sector Credit m/m",
@@ -64,6 +64,14 @@
    "impact": "Low",
    "forecast": "",
    "previous": ""
+  },
+  {
+   "title": "BOJ Core CPI y/y",
+   "country": "JPY",
+   "date": "2026-12-22T00:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "2.3%"
   },
   {
    "title": "Current Account",
