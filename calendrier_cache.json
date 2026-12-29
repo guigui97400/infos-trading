@@ -1,5 +1,5 @@
 {
- "t": 1798565994.7947304,
+ "t": 1798584639.8182003,
  "data": [
   {
    "title": "Bank Holiday",
@@ -158,7 +158,7 @@
    "country": "USD",
    "date": "2026-12-30T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-0.5M",
+   "forecast": "0.5M",
    "previous": "0.8M"
   },
   {
@@ -214,7 +214,7 @@
    "country": "USD",
    "date": "2026-12-31T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-92B",
    "previous": "-101B"
   },
   {
