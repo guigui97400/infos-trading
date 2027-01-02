@@ -1,5 +1,5 @@
 {
- "t": 1798854941.0050144,
+ "t": 1798879160.2265365,
  "data": [
   {
    "title": "Bank Holiday",
@@ -302,6 +302,14 @@
    "country": "USD",
    "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2027-01-02T09:00:00-05:00",
+   "impact": "Medium",
    "forecast": "",
    "previous": ""
   }
